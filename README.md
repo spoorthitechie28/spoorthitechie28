@@ -61,11 +61,11 @@ https://personal-portfolio-weld-rho-42.vercel.app/
 ## 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=spoorthitechie28&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=spoorthitechie28&show_icons=true&theme=tokyonight&cache_seconds=1800" />
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=spoorthitechie28&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com?user=spoorthitechie28&theme=tokyonight" />
 </p>
 
 ---
