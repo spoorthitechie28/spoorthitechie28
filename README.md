@@ -46,7 +46,7 @@ Passionate about building secure, scalable, and user-focused web applications us
 ## 🌐 Portfolio
 
 🚀 Portfolio Link:  
-(Add your portfolio link here later)
+https://personal-portfolio-weld-rho-42.vercel.app/
 
 ---
 
