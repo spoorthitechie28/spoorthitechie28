@@ -65,7 +65,7 @@ https://personal-portfolio-weld-rho-42.vercel.app/
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=spoorthitechie28&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=spoorthitechie28&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
